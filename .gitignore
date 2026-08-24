@@ -1,0 +1,11 @@
+node_modules/
+dist/
+tools/
+.run_pids
+*.log
+.DS_Store
+.env
+data/*.db
+data/*.db-*
+data/uploads/*
+!data/uploads/seed_*
